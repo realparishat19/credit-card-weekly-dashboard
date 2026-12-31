@@ -1,4 +1,4 @@
--- Views that Power BI connects to, so revenue and the groupings are defined once.
+-- Views the dashboard export and analysis read from, so revenue and the groupings are defined once.
 DROP VIEW IF EXISTS weekly_summary, card_customer;
 
 CREATE VIEW card_customer AS

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Credit Card Weekly Dashboard</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Credit card weekly dashboard</h1>
+    <p id="latest" aria-live="polite"></p>
+  </header>
+  <form id="filters" aria-label="Filters"></form>
+  <section id="kpis" aria-label="Totals"></section>
+  <section class="card">
+    <h2 id="trend-title"></h2>
+    <div id="trend"></div>
+  </section>
+  <section id="segments" aria-label="Breakdown by segment"></section>
+  <details class="card">
+    <summary>Weekly figures as a table</summary>
+    <div class="scroll"><table id="weeks"></table></div>
+  </details>
+  <details class="card">
+    <summary>Segment figures as a table</summary>
+    <div class="scroll"><table id="segment-table"></table></div>
+  </details>
+  <footer>
+    <p>Revenue is transaction amount plus interest earned plus annual fees. Amounts are in the dataset's own units; it names no currency.</p>
+    <p>Each customer appears in one week only, so week-on-week changes compare different customers.</p>
+    <p>Dataset and project idea: <a href="https://github.com/rishabhnmishra/Credit_Card_Financial_Dashboard">Rishabh Mishra's public tutorial</a>. Data prepared in PostgreSQL.</p>
+  </footer>
+</main>
+<div id="tip" role="status" hidden></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
