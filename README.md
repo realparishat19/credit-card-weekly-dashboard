@@ -9,6 +9,8 @@ Weekly view of card revenue, transactions and delinquency for 10,293 customers a
 createdb credit_card
 psql -d credit_card -f sql/01_schema.sql
 psql -d credit_card -f sql/02_load.sql
+psql -d credit_card -f sql/03_views.sql
+psql -d credit_card -f sql/04_analysis.sql
 ```
 
 ## Credits
